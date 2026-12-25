@@ -1,3 +1,4 @@
+import { ALGORAND_APP_ID } from "@/lib/algorand";
 import { motion } from "framer-motion";
 import { useWallet, truncateAddress } from "@/contexts/WalletContext";
 import { useEffect, useState } from "react";
@@ -28,7 +29,7 @@ const DashboardTopBar = () => {
         </div>
         <div className="w-[1px] h-4 bg-border" />
         <span className="text-xs text-muted-foreground mono-data">
-          App #{import.meta.env.VITE_ALGORAND_APP_ID || "—"}
+          App #{ALGORAND_APP_ID}
         </span>
       </div>
 

@@ -9,7 +9,7 @@ export async function generateReclaimProof(
   const providerId = import.meta.env.VITE_RECLAIM_PROVIDER_ID as string;
 
   if (!appId || !appSecret || !providerId) {
-    throw new Error("Missing Reclaim environment configuration (VITE_RECLAIM_APP_ID, VITE_RECLAIM_APP_SECRET, VITE_RECLAIM_PROVIDER_ID)");
+    throw new Error("Proof generation isn't set up on this copy of Acre. Set the VITE_RECLAIM_* variables to turn it on.");
   }
 
   const { ReclaimProofRequest } = await import("@reclaimprotocol/js-sdk");

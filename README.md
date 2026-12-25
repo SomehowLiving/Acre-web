@@ -2,7 +2,7 @@
 
 > Privacy-preserving income verification for gig workers, built on Algorand.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-acre--web--three.vercel.app-22c55e?style=for-the-badge)](https://acre-web-three.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-acre.somehowliving.tech-22c55e?style=for-the-badge)](https://acre.somehowliving.tech/)
 
 [![Built on Algorand](https://img.shields.io/badge/Built%20on-Algorand-00BCD4?style=flat-square)](https://algorand.com)
 [![ZK Proofs](https://img.shields.io/badge/ZK%20Proofs-Noir-7C3AED?style=flat-square)](https://noir-lang.org)
@@ -145,7 +145,7 @@ acre-web/
 
 ## Deployment
 
-Production: https://acre-web-three.vercel.app/
+Production: https://acre.somehowliving.tech/
 
 Vercel settings:
 

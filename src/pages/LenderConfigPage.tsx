@@ -4,7 +4,7 @@ import DashboardTopBar from "@/components/dashboard/DashboardTopBar";
 import { useWallet } from "@/contexts/WalletContext";
 import { fetchBlueScore, fetchCreditLimit, fetchEligibility, fetchUserProfile } from "@/lib/api";
 
-const baseUrl = ((import.meta.env.VITE_BACKEND_VERIFY_URL as string) || "http://localhost:3001/verify-proof").replace(/\/(verify-proof|verify-worker-profile)\/?$/, "");
+const baseUrl = ((import.meta.env.VITE_BACKEND_VERIFY_URL as string) || "/verify-proof").replace(/\/(verify-proof|verify-worker-profile)\/?$/, "");
 
 const LenderConfigPage = () => {
   const { account } = useWallet();

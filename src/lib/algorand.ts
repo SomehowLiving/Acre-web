@@ -2,6 +2,8 @@ import algosdk from "algosdk";
 
 const ALGOD_SERVER = (import.meta.env.VITE_ALGOD_SERVER as string) || "https://testnet-api.algonode.cloud";
 const ALGOD_TOKEN = (import.meta.env.VITE_ALGOD_TOKEN as string) || "";
+/** The Acre contract on Algorand TestNet. */
+export const ALGORAND_APP_ID = (import.meta.env.VITE_ALGORAND_APP_ID as string) || "764223486";
 const MIN_BALANCE_FOR_OPT_IN_MICROALGO = 200_000;
 
 export function getAlgodClient(): algosdk.Algodv2 {
@@ -92,8 +94,7 @@ export async function optInToApp(
 }
 
 export function getAlgorandAppId(): number {
-  const raw = import.meta.env.VITE_ALGORAND_APP_ID as string | undefined;
-  if (!raw) throw new Error("Missing VITE_ALGORAND_APP_ID");
+  const raw = ALGORAND_APP_ID;
   const id = Number(raw);
   if (!Number.isInteger(id) || id <= 0) throw new Error("Invalid VITE_ALGORAND_APP_ID");
   return id;
